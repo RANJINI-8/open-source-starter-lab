@@ -1,15 +1,19 @@
 # Contributors
 
-Add a small profile card here if you make a contribution.
+Add your card below once you make your contribution.
 
 Use `contributors/your-github-username.md`.
 
 Keep it simple:
 
+> Please do not share private details like email or phone number.
+
 ```md
 # @your-github-username
 
-- Learning: Git and GitHub
-- First contribution: docs improvement
-- Favorite command: git status
+- Interests: Open source, documentation
+- Currently learning: Git workflows
+- First Contribution: Docs Improvement
+- Here to: Collaborate and contribute
+- Most used command: git status
 ```
